@@ -1,6 +1,6 @@
 # Fastly IP Ranges
 
-Last updated: 2026-11-27 19:15:24 UTC
+Last updated: 2026-11-28 17:51:50 UTC
 
 ## Summary Statistics
 

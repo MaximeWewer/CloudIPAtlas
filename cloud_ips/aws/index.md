@@ -1,18 +1,18 @@
 # AWS IP Ranges
 
-Last updated: 2026-11-27 19:15:26 UTC
+Last updated: 2026-11-28 17:51:52 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,501
-- **IPv4 ranges**: 7,966 (102,747,725 addresses)
+- **Total IPs/Ranges**: 11,502
+- **IPv4 ranges**: 7,967 (102,747,981 addresses)
 - **IPv6 ranges**: 3,535 (96,095,956,298 /64 subnets)
 
 ## Services (27)
 
 | Service | IP Ranges |
 |---------|----------:|
-| AMAZON | 9,407 |
+| AMAZON | 9,408 |
 | AMAZON_APPFLOW | 48 |
 | AMAZON_CONNECT | 36 |
 | API_GATEWAY | 216 |
@@ -25,7 +25,7 @@ Last updated: 2026-11-27 19:15:26 UTC
 | CODEBUILD | 61 |
 | DYNAMODB | 96 |
 | EBS | 105 |
-| EC2 | 4,498 |
+| EC2 | 4,499 |
 | EC2_INSTANCE_CONNECT | 74 |
 | EFS | 201 |
 | GLOBALACCELERATOR | 181 |
@@ -55,7 +55,7 @@ Last updated: 2026-11-27 19:15:26 UTC
 | ap-south-2 | 122 |
 | ap-southeast-1 | 426 |
 | ap-southeast-2 | 339 |
-| ap-southeast-3 | 137 |
+| ap-southeast-3 | 138 |
 | ap-southeast-4 | 115 |
 | ap-southeast-5 | 108 |
 | ap-southeast-6 | 84 |

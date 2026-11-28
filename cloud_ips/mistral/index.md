@@ -1,6 +1,6 @@
 # Mistral IP Ranges
 
-Last updated: 2026-11-27 19:15:34 UTC
+Last updated: 2026-11-28 17:52:00 UTC
 
 ## Summary Statistics
 
