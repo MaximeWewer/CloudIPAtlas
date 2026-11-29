@@ -1,6 +1,6 @@
 # Starlink IP Ranges
 
-Last updated: 2026-11-28 17:51:55 UTC
+Last updated: 2026-11-29 18:23:06 UTC
 
 ## Summary Statistics
 
