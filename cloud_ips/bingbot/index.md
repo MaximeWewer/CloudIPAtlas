@@ -1,6 +1,6 @@
 # Bingbot IP Ranges
 
-Last updated: 2026-11-29 18:23:07 UTC
+Last updated: 2026-11-30 22:59:47 UTC
 
 ## Summary Statistics
 

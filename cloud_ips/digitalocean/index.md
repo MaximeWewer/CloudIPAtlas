@@ -1,11 +1,11 @@
 # DigitalOcean IP Ranges
 
-Last updated: 2026-11-29 18:23:04 UTC
+Last updated: 2026-11-30 22:59:44 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 1,241
-- **IPv4 ranges**: 1,093 (3,157,376 addresses)
+- **Total IPs/Ranges**: 1,242
+- **IPv4 ranges**: 1,094 (3,158,400 addresses)
 - **IPv6 ranges**: 148 (65,683 /64 subnets)
 
 ## Regions (16)
@@ -16,7 +16,7 @@ Last updated: 2026-11-29 18:23:04 UTC
 | Bangalore, IN | 44 |
 | Clifton, US | 102 |
 | Douglasville, US | 7 |
-| Frankfurt, DE | 112 |
+| Frankfurt, DE | 113 |
 | Kansas City, US | 4 |
 | London, GB | 67 |
 | Memphis, US | 5 |
