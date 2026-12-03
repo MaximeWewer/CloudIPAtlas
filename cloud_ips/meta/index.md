@@ -1,12 +1,12 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-02 07:23:29 UTC
+Last updated: 2026-12-03 12:09:00 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 719
-- **IPv4 ranges**: 298 (111,104 addresses)
-- **IPv6 ranges**: 421 (27,590,656 /64 subnets)
+- **Total IPs/Ranges**: 722
+- **IPv4 ranges**: 299 (111,360 addresses)
+- **IPv6 ranges**: 423 (27,721,728 /64 subnets)
 
 ## Regions (132)
 
@@ -117,7 +117,7 @@ Last updated: 2026-12-02 07:23:29 UTC
 | Rome, IT | 4 |
 | Rosemount, US | 2 |
 | Sahibzada Ajit Singh Nagar, IN | 2 |
-| Saint-Denis, FR | 8 |
+| Saint-Denis, FR | 12 |
 | San Francisco, US | 2 |
 | San Jose, US | 8 |
 | Sandston, US | 4 |
@@ -128,7 +128,7 @@ Last updated: 2026-12-02 07:23:29 UTC
 | Seoul, KR | 6 |
 | Singapore, SG | 23 |
 | Social Circle, US | 4 |
-| Sofia, BG | 9 |
+| Sofia, BG | 8 |
 | Southfield, US | 2 |
 | Springfield, US | 4 |
 | Sterling, US | 2 |

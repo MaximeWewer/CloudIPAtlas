@@ -1,11 +1,11 @@
 # Vultr IP Ranges
 
-Last updated: 2026-12-02 07:23:24 UTC
+Last updated: 2026-12-03 12:08:56 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 494
-- **IPv4 ranges**: 442 (1,046,528 addresses)
+- **Total IPs/Ranges**: 496
+- **IPv4 ranges**: 444 (1,054,720 addresses)
 - **IPv6 ranges**: 52 (3,355,574,272 /64 subnets)
 
 ## Regions (38)
@@ -15,7 +15,7 @@ Last updated: 2026-12-02 07:23:24 UTC
 | AUBERVILLIERS, FR | 20 |
 | Alexandria, AU | 20 |
 | Amsterdam, NL | 33 |
-| Atlanta, US | 25 |
+| Atlanta, US | 26 |
 | Bangalore, IN | 4 |
 | Chicago, US | 1 |
 | Dallas, US | 29 |
@@ -41,7 +41,7 @@ Last updated: 2026-12-02 07:23:24 UTC
 | Rosh HaAyin, IL | 3 |
 | Santa Clara, US | 12 |
 | Santiago de Queretaro, MX | 3 |
-| Santiago, CL | 2 |
+| Santiago, CL | 3 |
 | Seoul, KR | 4 |
 | Shinagawa-ku, JP | 44 |
 | Singapore, SG | 19 |
