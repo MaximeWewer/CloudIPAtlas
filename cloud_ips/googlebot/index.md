@@ -1,12 +1,12 @@
 # Googlebot IP Ranges
 
-Last updated: 2026-12-03 12:08:58 UTC
+Last updated: 2026-12-04 18:32:56 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 2,189
-- **IPv4 ranges**: 1,106 (35,040 addresses)
-- **IPv6 ranges**: 1,083 (1,083 /64 subnets)
+- **Total IPs/Ranges**: 2,185
+- **IPv4 ranges**: 1,104 (34,976 addresses)
+- **IPv6 ranges**: 1,081 (1,081 /64 subnets)
 
 ## Services (4)
 
@@ -14,6 +14,6 @@ Last updated: 2026-12-03 12:08:58 UTC
 |---------|----------:|
 | googlebot | 317 |
 | special-crawlers | 272 |
-| user-triggered-fetchers | 1,096 |
+| user-triggered-fetchers | 1,092 |
 | user-triggered-fetchers-google | 504 |
 

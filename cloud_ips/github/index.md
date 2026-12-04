@@ -1,6 +1,6 @@
 # GitHub IP Ranges
 
-Last updated: 2026-12-03 12:09:00 UTC
+Last updated: 2026-12-04 18:32:57 UTC
 
 ## Summary Statistics
 

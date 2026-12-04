@@ -1,18 +1,18 @@
 # AWS IP Ranges
 
-Last updated: 2026-12-03 12:08:51 UTC
+Last updated: 2026-12-04 18:32:50 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,535
-- **IPv4 ranges**: 8,000 (102,753,997 addresses)
-- **IPv6 ranges**: 3,535 (96,095,956,298 /64 subnets)
+- **Total IPs/Ranges**: 11,545
+- **IPv4 ranges**: 8,007 (102,762,829 addresses)
+- **IPv6 ranges**: 3,538 (96,096,152,906 /64 subnets)
 
 ## Services (27)
 
 | Service | IP Ranges |
 |---------|----------:|
-| AMAZON | 9,408 |
+| AMAZON | 9,417 |
 | AMAZON_APPFLOW | 48 |
 | AMAZON_CONNECT | 36 |
 | API_GATEWAY | 216 |
@@ -25,9 +25,9 @@ Last updated: 2026-12-03 12:08:51 UTC
 | CODEBUILD | 90 |
 | DYNAMODB | 96 |
 | EBS | 105 |
-| EC2 | 4,499 |
+| EC2 | 4,507 |
 | EC2_INSTANCE_CONNECT | 74 |
-| EFS | 205 |
+| EFS | 206 |
 | GLOBALACCELERATOR | 181 |
 | IVS_LOW_LATENCY | 2 |
 | IVS_REALTIME | 254 |
@@ -37,7 +37,7 @@ Last updated: 2026-12-03 12:08:51 UTC
 | ROUTE53_HEALTHCHECKS | 57 |
 | ROUTE53_HEALTHCHECKS_PUBLISHING | 39 |
 | ROUTE53_RESOLVER | 638 |
-| S3 | 1,151 |
+| S3 | 1,155 |
 | WORKSPACES_GATEWAYS | 116 |
 
 ## Regions (43)
@@ -55,7 +55,7 @@ Last updated: 2026-12-03 12:08:51 UTC
 | ap-south-2 | 123 |
 | ap-southeast-1 | 427 |
 | ap-southeast-2 | 340 |
-| ap-southeast-3 | 138 |
+| ap-southeast-3 | 139 |
 | ap-southeast-4 | 116 |
 | ap-southeast-5 | 109 |
 | ap-southeast-6 | 85 |
@@ -72,19 +72,19 @@ Last updated: 2026-12-03 12:08:51 UTC
 | eu-west-1 | 530 |
 | eu-west-2 | 417 |
 | eu-west-3 | 231 |
-| eusc-de-east-1 | 101 |
+| eusc-de-east-1 | 102 |
 | il-central-1 | 113 |
 | me-central-1 | 105 |
 | me-south-1 | 188 |
 | me-west-1 | 70 |
 | mx-central-1 | 88 |
 | sa-east-1 | 313 |
-| sa-west-1 | 73 |
-| us-east-1 | 1,453 |
+| sa-west-1 | 74 |
+| us-east-1 | 1,456 |
 | us-east-2 | 584 |
 | us-gov-east-1 | 127 |
 | us-gov-west-1 | 156 |
 | us-south-1 | 92 |
 | us-west-1 | 585 |
-| us-west-2 | 811 |
+| us-west-2 | 815 |
 
