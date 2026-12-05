@@ -1,6 +1,6 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-04 18:32:58 UTC
+Last updated: 2026-12-05 18:30:51 UTC
 
 ## Summary Statistics
 
