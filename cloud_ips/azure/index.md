@@ -1,6 +1,6 @@
 # Azure IP Ranges
 
-Last updated: 2026-12-06 18:23:18 UTC
+Last updated: 2026-12-07 23:27:25 UTC
 
 ## Summary Statistics
 
