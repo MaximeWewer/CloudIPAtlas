@@ -1,6 +1,6 @@
 # Yandex IP Ranges
 
-Last updated: 2026-12-07 23:27:28 UTC
+Last updated: 2026-12-08 21:38:31 UTC
 
 ## Summary Statistics
 

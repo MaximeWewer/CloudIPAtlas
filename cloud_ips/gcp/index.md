@@ -1,18 +1,18 @@
 # GCP IP Ranges
 
-Last updated: 2026-12-07 23:27:13 UTC
+Last updated: 2026-12-08 21:38:21 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 1,153
-- **IPv4 ranges**: 1,058 (19,385,984 addresses)
+- **Total IPs/Ranges**: 1,163
+- **IPv4 ranges**: 1,068 (19,402,880 addresses)
 - **IPv6 ranges**: 95 (97,845,248 /64 subnets)
 
 ## Services (1)
 
 | Service | IP Ranges |
 |---------|----------:|
-| Google Cloud | 1,153 |
+| Google Cloud | 1,163 |
 
 ## Regions (48)
 
@@ -31,7 +31,7 @@ Last updated: 2026-12-07 23:27:13 UTC
 | asia-southeast3 | 6 |
 | australia-southeast1 | 27 |
 | australia-southeast2 | 12 |
-| europe-central2 | 11 |
+| europe-central2 | 13 |
 | europe-north1 | 11 |
 | europe-north2 | 6 |
 | europe-southwest1 | 11 |
@@ -47,7 +47,7 @@ Last updated: 2026-12-07 23:27:13 UTC
 | europe-west9 | 9 |
 | global | 44 |
 | me-central1 | 8 |
-| me-central2 | 17 |
+| me-central2 | 19 |
 | me-west1 | 14 |
 | northamerica-northeast1 | 28 |
 | northamerica-northeast2 | 15 |
@@ -57,12 +57,12 @@ Last updated: 2026-12-07 23:27:13 UTC
 | us-central1 | 111 |
 | us-central2 | 14 |
 | us-east1 | 50 |
-| us-east4 | 55 |
+| us-east4 | 57 |
 | us-east5 | 20 |
 | us-east7 | 11 |
 | us-south1 | 22 |
-| us-west1 | 70 |
-| us-west2 | 25 |
+| us-west1 | 73 |
+| us-west2 | 26 |
 | us-west3 | 16 |
 | us-west4 | 15 |
 | us-west8 | 6 |

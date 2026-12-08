@@ -1,12 +1,12 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-07 23:27:25 UTC
+Last updated: 2026-12-08 21:38:29 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 724
-- **IPv4 ranges**: 300 (111,872 addresses)
-- **IPv6 ranges**: 424 (27,787,264 /64 subnets)
+- **Total IPs/Ranges**: 725
+- **IPv4 ranges**: 300 (112,128 addresses)
+- **IPv6 ranges**: 425 (27,852,800 /64 subnets)
 
 ## Regions (132)
 
@@ -99,7 +99,7 @@ Last updated: 2026-12-07 23:27:25 UTC
 | Mumbai, IN | 12 |
 | Munich, DE | 4 |
 | New Albany, US | 14 |
-| New York, US | 11 |
+| New York, US | 12 |
 | Noida, IN | 13 |
 | Odense, DK | 2 |
 | Osaka, JP | 6 |
