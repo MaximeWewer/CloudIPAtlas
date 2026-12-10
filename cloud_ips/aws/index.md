@@ -1,18 +1,18 @@
 # AWS IP Ranges
 
-Last updated: 2026-12-08 21:38:22 UTC
+Last updated: 2026-12-10 00:26:36 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,555
-- **IPv4 ranges**: 8,012 (102,763,089 addresses)
-- **IPv6 ranges**: 3,543 (96,096,415,306 /64 subnets)
+- **Total IPs/Ranges**: 11,565
+- **IPv4 ranges**: 8,021 (102,763,867 addresses)
+- **IPv6 ranges**: 3,544 (96,096,480,842 /64 subnets)
 
 ## Services (27)
 
 | Service | IP Ranges |
 |---------|----------:|
-| AMAZON | 9,427 |
+| AMAZON | 9,437 |
 | AMAZON_APPFLOW | 48 |
 | AMAZON_CONNECT | 36 |
 | API_GATEWAY | 216 |
@@ -25,7 +25,7 @@ Last updated: 2026-12-08 21:38:22 UTC
 | CODEBUILD | 90 |
 | DYNAMODB | 96 |
 | EBS | 105 |
-| EC2 | 4,511 |
+| EC2 | 4,513 |
 | EC2_INSTANCE_CONNECT | 74 |
 | EFS | 206 |
 | GLOBALACCELERATOR | 181 |
@@ -51,12 +51,12 @@ Last updated: 2026-12-08 21:38:22 UTC
 | ap-northeast-1 | 413 |
 | ap-northeast-2 | 270 |
 | ap-northeast-3 | 178 |
-| ap-south-1 | 301 |
+| ap-south-1 | 305 |
 | ap-south-2 | 123 |
 | ap-southeast-1 | 427 |
 | ap-southeast-2 | 340 |
 | ap-southeast-3 | 139 |
-| ap-southeast-4 | 117 |
+| ap-southeast-4 | 118 |
 | ap-southeast-5 | 109 |
 | ap-southeast-6 | 85 |
 | ap-southeast-7 | 92 |
@@ -80,11 +80,11 @@ Last updated: 2026-12-08 21:38:22 UTC
 | mx-central-1 | 88 |
 | sa-east-1 | 313 |
 | sa-west-1 | 74 |
-| us-east-1 | 1,464 |
+| us-east-1 | 1,466 |
 | us-east-2 | 584 |
 | us-gov-east-1 | 127 |
 | us-gov-west-1 | 156 |
-| us-south-1 | 93 |
+| us-south-1 | 96 |
 | us-west-1 | 585 |
 | us-west-2 | 813 |
 
