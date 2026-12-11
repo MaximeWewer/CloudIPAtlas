@@ -1,12 +1,12 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-10 00:26:40 UTC
+Last updated: 2026-12-11 02:57:23 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 725
-- **IPv4 ranges**: 300 (112,128 addresses)
-- **IPv6 ranges**: 425 (27,852,800 /64 subnets)
+- **Total IPs/Ranges**: 727
+- **IPv4 ranges**: 301 (112,640 addresses)
+- **IPv6 ranges**: 426 (27,918,336 /64 subnets)
 
 ## Regions (132)
 
@@ -126,7 +126,7 @@ Last updated: 2026-12-10 00:26:40 UTC
 | Seattle, US | 8 |
 | Seongnam, KR | 4 |
 | Seoul, KR | 6 |
-| Singapore, SG | 23 |
+| Singapore, SG | 25 |
 | Social Circle, US | 4 |
 | Sofia, BG | 8 |
 | Southfield, US | 2 |

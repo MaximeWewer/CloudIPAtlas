@@ -1,6 +1,6 @@
 # Zscaler IP Ranges
 
-Last updated: 2026-12-10 00:26:39 UTC
+Last updated: 2026-12-11 02:57:17 UTC
 
 ## Summary Statistics
 
