@@ -1,18 +1,18 @@
 # DigitalOcean IP Ranges
 
-Last updated: 2026-12-11 02:57:15 UTC
+Last updated: 2026-12-12 02:57:29 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 1,242
-- **IPv4 ranges**: 1,094 (3,158,400 addresses)
+- **Total IPs/Ranges**: 1,243
+- **IPv4 ranges**: 1,095 (3,159,424 addresses)
 - **IPv6 ranges**: 148 (65,683 /64 subnets)
 
 ## Regions (16)
 
 | Region | IP Ranges |
 |--------|----------:|
-| Amsterdam, NL | 225 |
+| Amsterdam, NL | 226 |
 | Bangalore, IN | 44 |
 | Clifton, US | 102 |
 | Douglasville, US | 7 |

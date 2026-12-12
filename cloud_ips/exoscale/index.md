@@ -1,6 +1,6 @@
 # Exoscale IP Ranges
 
-Last updated: 2026-12-11 02:57:19 UTC
+Last updated: 2026-12-12 02:57:32 UTC
 
 ## Summary Statistics
 

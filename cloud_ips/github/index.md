@@ -1,11 +1,11 @@
 # GitHub IP Ranges
 
-Last updated: 2026-12-11 02:57:22 UTC
+Last updated: 2026-12-12 02:57:34 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 8,579
-- **IPv4 ranges**: 5,845 (28,660,274 addresses)
+- **Total IPs/Ranges**: 8,586
+- **IPv4 ranges**: 5,852 (28,660,026 addresses)
 - **IPv6 ranges**: 2,734 (38,668,739,578 /64 subnets)
 
 ## Services (11)
@@ -13,7 +13,7 @@ Last updated: 2026-12-11 02:57:22 UTC
 | Service | IP Ranges |
 |---------|----------:|
 | actions | 8,350 |
-| actions_macos | 8 |
+| actions_macos | 24 |
 | api | 26 |
 | copilot | 106 |
 | git | 135 |

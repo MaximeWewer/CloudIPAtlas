@@ -1,10 +1,10 @@
 # Gcore IP Ranges
 
-Last updated: 2026-12-11 02:57:24 UTC
+Last updated: 2026-12-12 02:57:35 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 1,806
-- **IPv4 ranges**: 972 (972 addresses)
-- **IPv6 ranges**: 834 (834 /64 subnets)
+- **Total IPs/Ranges**: 1,804
+- **IPv4 ranges**: 971 (971 addresses)
+- **IPv6 ranges**: 833 (833 /64 subnets)
 
