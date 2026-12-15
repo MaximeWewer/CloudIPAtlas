@@ -1,11 +1,11 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-14 01:27:30 UTC
+Last updated: 2026-12-15 07:10:51 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 727
-- **IPv4 ranges**: 301 (112,640 addresses)
+- **Total IPs/Ranges**: 726
+- **IPv4 ranges**: 300 (112,384 addresses)
 - **IPv6 ranges**: 426 (27,918,336 /64 subnets)
 
 ## Regions (132)
@@ -74,7 +74,7 @@ Last updated: 2026-12-14 01:27:30 UTC
 | Johannesburg, ZA | 4 |
 | Kansas City, US | 2 |
 | Kolkata, IN | 8 |
-| Kuala Lumpur, MY | 9 |
+| Kuala Lumpur, MY | 8 |
 | Kuna, US | 2 |
 | Kyiv, UA | 4 |
 | Lagos, NG | 2 |
