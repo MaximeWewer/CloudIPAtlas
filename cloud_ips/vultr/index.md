@@ -1,11 +1,11 @@
 # Vultr IP Ranges
 
-Last updated: 2026-12-15 07:10:49 UTC
+Last updated: 2026-12-16 04:35:50 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 496
-- **IPv4 ranges**: 444 (1,054,720 addresses)
+- **Total IPs/Ranges**: 498
+- **IPv4 ranges**: 446 (1,058,816 addresses)
 - **IPv6 ranges**: 52 (3,355,574,272 /64 subnets)
 
 ## Regions (38)
@@ -34,8 +34,8 @@ Last updated: 2026-12-15 07:10:49 UTC
 | Milan, IT | 3 |
 | Mumbai, IN | 3 |
 | Noida, IN | 2 |
-| Osaka, JP | 3 |
-| Osasco, BR | 3 |
+| Osaka, JP | 4 |
+| Osasco, BR | 4 |
 | Piscataway, US | 64 |
 | Port Melbourne, AU | 3 |
 | Rosh HaAyin, IL | 3 |

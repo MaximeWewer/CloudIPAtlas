@@ -1,10 +1,10 @@
 # Starlink IP Ranges
 
-Last updated: 2026-12-15 07:10:49 UTC
+Last updated: 2026-12-16 04:35:49 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 13,972
-- **IPv4 ranges**: 6,082 (944,916 addresses)
-- **IPv6 ranges**: 7,890 (16,628,196,902 /64 subnets)
+- **Total IPs/Ranges**: 13,986
+- **IPv4 ranges**: 6,092 (947,476 addresses)
+- **IPv6 ranges**: 7,894 (16,795,969,062 /64 subnets)
 

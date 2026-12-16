@@ -1,18 +1,18 @@
 # GCP IP Ranges
 
-Last updated: 2026-12-15 07:10:43 UTC
+Last updated: 2026-12-16 04:35:43 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 1,163
-- **IPv4 ranges**: 1,068 (19,402,880 addresses)
+- **Total IPs/Ranges**: 1,169
+- **IPv4 ranges**: 1,074 (19,415,680 addresses)
 - **IPv6 ranges**: 95 (97,845,248 /64 subnets)
 
 ## Services (1)
 
 | Service | IP Ranges |
 |---------|----------:|
-| Google Cloud | 1,163 |
+| Google Cloud | 1,169 |
 
 ## Regions (48)
 
@@ -54,11 +54,11 @@ Last updated: 2026-12-15 07:10:43 UTC
 | northamerica-south1 | 8 |
 | southamerica-east1 | 16 |
 | southamerica-west1 | 16 |
-| us-central1 | 111 |
+| us-central1 | 113 |
 | us-central2 | 14 |
-| us-east1 | 50 |
+| us-east1 | 52 |
 | us-east4 | 57 |
-| us-east5 | 20 |
+| us-east5 | 22 |
 | us-east7 | 11 |
 | us-south1 | 22 |
 | us-west1 | 73 |

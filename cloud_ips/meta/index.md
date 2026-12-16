@@ -1,12 +1,12 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-15 07:10:51 UTC
+Last updated: 2026-12-16 04:35:51 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 726
-- **IPv4 ranges**: 300 (112,384 addresses)
-- **IPv6 ranges**: 426 (27,918,336 /64 subnets)
+- **Total IPs/Ranges**: 730
+- **IPv4 ranges**: 302 (113,408 addresses)
+- **IPv6 ranges**: 428 (28,049,408 /64 subnets)
 
 ## Regions (132)
 
@@ -74,7 +74,7 @@ Last updated: 2026-12-15 07:10:51 UTC
 | Johannesburg, ZA | 4 |
 | Kansas City, US | 2 |
 | Kolkata, IN | 8 |
-| Kuala Lumpur, MY | 8 |
+| Kuala Lumpur, MY | 10 |
 | Kuna, US | 2 |
 | Kyiv, UA | 4 |
 | Lagos, NG | 2 |
@@ -125,7 +125,7 @@ Last updated: 2026-12-15 07:10:51 UTC
 | Santiago de Queretaro, MX | 9 |
 | Seattle, US | 8 |
 | Seongnam, KR | 4 |
-| Seoul, KR | 6 |
+| Seoul, KR | 8 |
 | Singapore, SG | 25 |
 | Social Circle, US | 4 |
 | Sofia, BG | 8 |
