@@ -1,14 +1,14 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-16 04:35:51 UTC
+Last updated: 2026-12-16 19:43:39 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 730
-- **IPv4 ranges**: 302 (113,408 addresses)
-- **IPv6 ranges**: 428 (28,049,408 /64 subnets)
+- **Total IPs/Ranges**: 728
+- **IPv4 ranges**: 302 (113,664 addresses)
+- **IPv6 ranges**: 426 (27,918,336 /64 subnets)
 
-## Regions (132)
+## Regions (133)
 
 | Region | IP Ranges |
 |--------|----------:|
@@ -95,6 +95,7 @@ Last updated: 2026-12-16 04:35:51 UTC
 | Milan, IT | 12 |
 | Minneapolis, US | 4 |
 | Montgomery, US | 6 |
+| Montreal, CA | 2 |
 | Mritini Mombasa, KE | 2 |
 | Mumbai, IN | 12 |
 | Munich, DE | 4 |
@@ -128,7 +129,7 @@ Last updated: 2026-12-16 04:35:51 UTC
 | Seoul, KR | 8 |
 | Singapore, SG | 25 |
 | Social Circle, US | 4 |
-| Sofia, BG | 8 |
+| Sofia, BG | 4 |
 | Southfield, US | 2 |
 | Springfield, US | 4 |
 | Sterling, US | 2 |

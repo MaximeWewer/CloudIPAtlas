@@ -1,6 +1,6 @@
 # Hetzner IP Ranges
 
-Last updated: 2026-12-16 04:35:56 UTC
+Last updated: 2026-12-16 19:43:45 UTC
 
 ## Summary Statistics
 
