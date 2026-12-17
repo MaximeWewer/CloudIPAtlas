@@ -1,6 +1,6 @@
 # Amazonbot IP Ranges
 
-Last updated: 2026-12-16 19:43:40 UTC
+Last updated: 2026-12-17 16:09:11 UTC
 
 ## Summary Statistics
 
