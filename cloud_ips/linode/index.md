@@ -1,12 +1,12 @@
 # Linode IP Ranges
 
-Last updated: 2026-12-17 16:09:04 UTC
+Last updated: 2026-12-18 15:59:23 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 5,511
+- **Total IPs/Ranges**: 5,513
 - **IPv4 ranges**: 5,413 (1,393,664 addresses)
-- **IPv6 ranges**: 98 (159,118,327,808 /64 subnets)
+- **IPv6 ranges**: 100 (163,413,360,640 /64 subnets)
 
 ## Regions (39)
 
@@ -20,7 +20,7 @@ Last updated: 2026-12-17 16:09:04 UTC
 | Bogota, CO | 4 |
 | Cedar Knolls, US | 395 |
 | Chennai, IN | 98 |
-| Chicago, US | 265 |
+| Chicago, US | 267 |
 | Denver, US | 4 |
 | Frankfurt, DE | 461 |
 | Fremont, US | 295 |
