@@ -1,18 +1,18 @@
 # AWS IP Ranges
 
-Last updated: 2026-12-18 15:59:21 UTC
+Last updated: 2026-12-19 15:15:32 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,617
-- **IPv4 ranges**: 8,067 (102,644,115 addresses)
-- **IPv6 ranges**: 3,550 (96,365,244,010 /64 subnets)
+- **Total IPs/Ranges**: 11,620
+- **IPv4 ranges**: 8,069 (102,661,011 addresses)
+- **IPv6 ranges**: 3,551 (96,633,679,466 /64 subnets)
 
 ## Services (27)
 
 | Service | IP Ranges |
 |---------|----------:|
-| AMAZON | 9,487 |
+| AMAZON | 9,490 |
 | AMAZON_APPFLOW | 48 |
 | AMAZON_CONNECT | 36 |
 | API_GATEWAY | 216 |
@@ -25,7 +25,7 @@ Last updated: 2026-12-18 15:59:21 UTC
 | CODEBUILD | 90 |
 | DYNAMODB | 96 |
 | EBS | 105 |
-| EC2 | 4,521 |
+| EC2 | 4,523 |
 | EC2_INSTANCE_CONNECT | 74 |
 | EFS | 208 |
 | GLOBALACCELERATOR | 183 |
@@ -51,7 +51,7 @@ Last updated: 2026-12-18 15:59:21 UTC
 | ap-northeast-1 | 413 |
 | ap-northeast-2 | 270 |
 | ap-northeast-3 | 179 |
-| ap-south-1 | 321 |
+| ap-south-1 | 322 |
 | ap-south-2 | 124 |
 | ap-southeast-1 | 428 |
 | ap-southeast-2 | 339 |
@@ -72,7 +72,7 @@ Last updated: 2026-12-18 15:59:21 UTC
 | eu-west-1 | 536 |
 | eu-west-2 | 417 |
 | eu-west-3 | 231 |
-| eusc-de-east-1 | 106 |
+| eusc-de-east-1 | 108 |
 | il-central-1 | 114 |
 | me-central-1 | 105 |
 | me-south-1 | 188 |
