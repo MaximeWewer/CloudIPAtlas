@@ -1,14 +1,14 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-19 15:15:37 UTC
+Last updated: 2026-12-20 15:29:02 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 728
-- **IPv4 ranges**: 302 (113,664 addresses)
-- **IPv6 ranges**: 426 (27,918,336 /64 subnets)
+- **Total IPs/Ranges**: 730
+- **IPv4 ranges**: 303 (114,176 addresses)
+- **IPv6 ranges**: 427 (27,983,872 /64 subnets)
 
-## Regions (133)
+## Regions (134)
 
 | Region | IP Ranges |
 |--------|----------:|
@@ -58,6 +58,7 @@ Last updated: 2026-12-19 15:15:37 UTC
 | Gallatin, US | 2 |
 | Garland, US | 2 |
 | Gift City Gandhinagar, IN | 2 |
+| Giza, EG | 2 |
 | Goodyear, US | 2 |
 | Guatemala, GT | 4 |
 | Hamburg, DE | 4 |

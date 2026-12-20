@@ -1,6 +1,6 @@
 # DuckDuckBot IP Ranges
 
-Last updated: 2026-12-19 15:15:39 UTC
+Last updated: 2026-12-20 15:29:02 UTC
 
 ## Summary Statistics
 
