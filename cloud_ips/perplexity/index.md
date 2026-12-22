@@ -1,6 +1,6 @@
 # Perplexity IP Ranges
 
-Last updated: 2026-12-21 19:36:36 UTC
+Last updated: 2026-12-22 17:18:51 UTC
 
 ## Summary Statistics
 

@@ -1,12 +1,12 @@
 # Azure IP Ranges
 
-Last updated: 2026-12-21 19:36:38 UTC
+Last updated: 2026-12-22 17:18:54 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 65,161
-- **IPv4 ranges**: 47,686 (117,426,589 addresses)
-- **IPv6 ranges**: 17,475 (613,885,937 /64 subnets)
+- **Total IPs/Ranges**: 65,222
+- **IPv4 ranges**: 47,736 (117,895,149 addresses)
+- **IPv6 ranges**: 17,486 (613,888,323 /64 subnets)
 
 ## Services (103)
 
@@ -27,7 +27,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | AzureAttestation | 657 |
 | AzureBackup | 594 |
 | AzureBotService | 206 |
-| AzureCloud | 16,440 |
+| AzureCloud | 16,484 |
 | AzureCognitiveSearch | 169 |
 | AzureConnectors | 610 |
 | AzureContainerRegistry | 1,242 |
@@ -56,7 +56,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | AzurePortal | 356 |
 | AzureQuantum | 52 |
 | AzureResourceManager | 517 |
-| AzureSecurityCenter | 407 |
+| AzureSecurityCenter | 423 |
 | AzureSentinel | 546 |
 | AzureSignalR | 199 |
 | AzureSiteRecovery | 1,292 |
@@ -94,7 +94,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | MicrosoftDefenderForEndpoint | 34 |
 | MicrosoftPurviewPolicyDistribution | 55 |
 | OneDsCollector | 202 |
-| PowerBI | 1,060 |
+| PowerBI | 1,061 |
 | PowerPlatformInfra | 1,590 |
 | PowerPlatformPlex | 487 |
 | PowerQueryOnline | 655 |
@@ -106,7 +106,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | ServiceFabric | 468 |
 | Sql | 1,517 |
 | SqlManagement | 870 |
-| Storage | 2,094 |
+| Storage | 2,102 |
 | StorageMover | 24 |
 | StorageSyncService | 238 |
 | SystemServiceAzureSpringAppsResourceProvider | 32 |
@@ -132,15 +132,15 @@ Last updated: 2026-12-21 19:36:38 UTC
 | CanadaCentral | 617 |
 | CanadaEast | 454 |
 | CentralIndia | 548 |
-| CentralUS | 859 |
+| CentralUS | 863 |
 | CentralUSEUAP | 327 |
 | ChileCentral | 211 |
 | Core | 1,067 |
 | DenmarkEast | 184 |
 | EastAsia | 590 |
 | EastUS | 1,365 |
-| EastUS2 | 992 |
-| EastUS2EUAP | 508 |
+| EastUS2 | 996 |
+| EastUS2EUAP | 510 |
 | EastUS2Stage | 2 |
 | EastUS3 | 159 |
 | EastUSSTG | 225 |
@@ -149,7 +149,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | FranceSouth | 319 |
 | Frontend | 229 |
 | GermanyNorth | 312 |
-| GermanyWestCentral | 457 |
+| GermanyWestCentral | 458 |
 | IndiaSouthCentral | 153 |
 | IndonesiaCentral | 245 |
 | IsraelCentral | 284 |
@@ -166,9 +166,9 @@ Last updated: 2026-12-21 19:36:38 UTC
 | MexicoCentral | 236 |
 | MicrosoftSecurity | 7 |
 | NewZealandNorth | 237 |
-| NorthCentralUS | 548 |
+| NorthCentralUS | 549 |
 | NorthCentralUSStage | 8 |
-| NorthEurope | 1,146 |
+| NorthEurope | 1,150 |
 | NortheastUS5 | 129 |
 | NorwayEast | 430 |
 | NorwayWest | 292 |
@@ -186,7 +186,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | SoutheastAsia3 | 132 |
 | SoutheastUS | 142 |
 | SoutheastUS3 | 129 |
-| SoutheastUS5 | 134 |
+| SoutheastUS5 | 137 |
 | SouthwestUS | 134 |
 | SpainCentral | 269 |
 | SwedenCentral | 421 |
@@ -200,17 +200,17 @@ Last updated: 2026-12-21 19:36:38 UTC
 | UKSouth | 779 |
 | UKWest | 537 |
 | WestCentralUS | 546 |
-| WestEurope | 1,360 |
+| WestEurope | 1,364 |
 | WestIndia | 260 |
 | WestUS | 1,161 |
-| WestUS2 | 792 |
-| WestUS3 | 573 |
-| australiacentral | 81 |
-| australiacentral2 | 65 |
-| australiaeast | 266 |
+| WestUS2 | 793 |
+| WestUS3 | 574 |
+| australiacentral | 83 |
+| australiacentral2 | 67 |
+| australiaeast | 267 |
 | australiasoutheast | 198 |
-| austriaeast | 91 |
-| belgiumcentral | 73 |
+| austriaeast | 93 |
+| belgiumcentral | 75 |
 | brazilne | 4 |
 | brazilse | 107 |
 | brazilsouth | 226 |
@@ -219,22 +219,22 @@ Last updated: 2026-12-21 19:36:38 UTC
 | centralfrance | 251 |
 | centralindia | 235 |
 | centralus | 983 |
-| centraluseuap | 287 |
-| chilec | 113 |
-| denmarkeast | 81 |
+| centraluseuap | 289 |
+| chilec | 114 |
+| denmarkeast | 82 |
 | eastasia | 237 |
-| eastus | 642 |
-| eastus2 | 1,539 |
-| eastus2euap | 606 |
+| eastus | 644 |
+| eastus2 | 1,540 |
+| eastus2euap | 609 |
 | eastus3 | 92 |
 | germanyn | 111 |
-| germanywc | 187 |
-| indiasouthcentral | 71 |
+| germanywc | 190 |
+| indiasouthcentral | 73 |
 | indonesiacentral | 105 |
-| israelcentral | 119 |
+| israelcentral | 120 |
 | israelnorthwest | 64 |
 | italynorth | 149 |
-| japaneast | 287 |
+| japaneast | 288 |
 | japanwest | 241 |
 | jioindiacentral | 48 |
 | jioindiawest | 61 |
@@ -244,9 +244,9 @@ Last updated: 2026-12-21 19:36:38 UTC
 | malaysiawest | 103 |
 | mexicocentral | 114 |
 | newzealandnorth | 120 |
-| northcentralus | 356 |
+| northcentralus | 358 |
 | northeastus5 | 43 |
-| northeurope | 469 |
+| northeurope | 471 |
 | northeurope2 | 10 |
 | norwaye | 129 |
 | norwayw | 98 |
@@ -255,18 +255,18 @@ Last updated: 2026-12-21 19:36:38 UTC
 | saudiarabiaeast | 69 |
 | southafricanorth | 164 |
 | southafricawest | 103 |
-| southcentralus | 632 |
+| southcentralus | 633 |
 | southcentralus2 | 40 |
 | southeastasia | 280 |
 | southeastasia3 | 47 |
 | southeastus | 41 |
 | southeastus3 | 45 |
-| southeastus5 | 45 |
+| southeastus5 | 49 |
 | southfrance | 113 |
 | southindia | 148 |
 | southwestus | 44 |
 | spaincentral | 123 |
-| swedencentral | 243 |
+| swedencentral | 245 |
 | swedensouth | 91 |
 | switzerlandn | 156 |
 | switzerlandw | 111 |
@@ -274,14 +274,14 @@ Last updated: 2026-12-21 19:36:38 UTC
 | taiwannorthwest | 92 |
 | uaecentral | 111 |
 | uaenorth | 160 |
-| uksouth | 252 |
+| uksouth | 253 |
 | ukwest | 156 |
 | usstagec | 86 |
 | usstagee | 87 |
 | westcentralus | 250 |
-| westeurope | 556 |
+| westeurope | 558 |
 | westindia | 110 |
-| westus | 507 |
+| westus | 509 |
 | westus2 | 468 |
 | westus3 | 257 |
 

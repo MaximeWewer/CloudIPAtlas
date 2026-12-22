@@ -1,11 +1,11 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-21 19:36:38 UTC
+Last updated: 2026-12-22 17:18:53 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 730
-- **IPv4 ranges**: 303 (114,176 addresses)
+- **Total IPs/Ranges**: 731
+- **IPv4 ranges**: 304 (114,432 addresses)
 - **IPv6 ranges**: 427 (27,983,872 /64 subnets)
 
 ## Regions (134)
@@ -83,7 +83,7 @@ Last updated: 2026-12-21 19:36:38 UTC
 | Lisbon, PT | 4 |
 | London, GB | 12 |
 | Los Angeles, US | 14 |
-| Los Lunas, US | 4 |
+| Los Lunas, US | 5 |
 | Lulea, SE | 2 |
 | Madrid, ES | 6 |
 | Manchester, GB | 6 |
