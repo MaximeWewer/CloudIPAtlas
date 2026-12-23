@@ -1,11 +1,11 @@
 # AWS IP Ranges
 
-Last updated: 2026-12-22 17:18:45 UTC
+Last updated: 2026-12-23 16:56:30 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,623
-- **IPv4 ranges**: 8,072 (102,662,547 addresses)
+- **Total IPs/Ranges**: 11,624
+- **IPv4 ranges**: 8,073 (102,663,059 addresses)
 - **IPv6 ranges**: 3,551 (96,633,679,466 /64 subnets)
 
 ## Services (27)
@@ -27,7 +27,7 @@ Last updated: 2026-12-22 17:18:45 UTC
 | EBS | 105 |
 | EC2 | 4,523 |
 | EC2_INSTANCE_CONNECT | 74 |
-| EFS | 208 |
+| EFS | 209 |
 | GLOBALACCELERATOR | 183 |
 | IVS_LOW_LATENCY | 2 |
 | IVS_REALTIME | 254 |
@@ -80,7 +80,7 @@ Last updated: 2026-12-22 17:18:45 UTC
 | mx-central-1 | 89 |
 | sa-east-1 | 313 |
 | sa-west-1 | 75 |
-| us-east-1 | 1,469 |
+| us-east-1 | 1,470 |
 | us-east-2 | 587 |
 | us-gov-east-1 | 127 |
 | us-gov-west-1 | 156 |

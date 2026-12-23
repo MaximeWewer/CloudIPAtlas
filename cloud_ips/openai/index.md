@@ -1,6 +1,6 @@
 # OpenAI IP Ranges
 
-Last updated: 2026-12-22 17:18:51 UTC
+Last updated: 2026-12-23 16:56:36 UTC
 
 ## Summary Statistics
 

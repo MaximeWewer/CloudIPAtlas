@@ -1,12 +1,12 @@
 # Meta IP Ranges
 
-Last updated: 2026-12-22 17:18:53 UTC
+Last updated: 2026-12-23 16:56:39 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 731
-- **IPv4 ranges**: 304 (114,432 addresses)
-- **IPv6 ranges**: 427 (27,983,872 /64 subnets)
+- **Total IPs/Ranges**: 733
+- **IPv4 ranges**: 305 (114,944 addresses)
+- **IPv6 ranges**: 428 (28,049,408 /64 subnets)
 
 ## Regions (134)
 
@@ -121,7 +121,7 @@ Last updated: 2026-12-22 17:18:53 UTC
 | Sahibzada Ajit Singh Nagar, IN | 2 |
 | Saint-Denis, FR | 12 |
 | San Francisco, US | 2 |
-| San Jose, US | 8 |
+| San Jose, US | 10 |
 | Sandston, US | 4 |
 | Santa Clara, US | 18 |
 | Santiago de Queretaro, MX | 9 |
