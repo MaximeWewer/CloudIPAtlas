@@ -1,18 +1,18 @@
 # AWS IP Ranges
 
-Last updated: 2026-12-23 16:56:30 UTC
+Last updated: 2026-12-24 16:55:07 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,624
-- **IPv4 ranges**: 8,073 (102,663,059 addresses)
+- **Total IPs/Ranges**: 11,627
+- **IPv4 ranges**: 8,076 (102,664,083 addresses)
 - **IPv6 ranges**: 3,551 (96,633,679,466 /64 subnets)
 
 ## Services (27)
 
 | Service | IP Ranges |
 |---------|----------:|
-| AMAZON | 9,493 |
+| AMAZON | 9,495 |
 | AMAZON_APPFLOW | 48 |
 | AMAZON_CONNECT | 36 |
 | API_GATEWAY | 216 |
@@ -27,8 +27,8 @@ Last updated: 2026-12-23 16:56:30 UTC
 | EBS | 105 |
 | EC2 | 4,523 |
 | EC2_INSTANCE_CONNECT | 74 |
-| EFS | 209 |
-| GLOBALACCELERATOR | 183 |
+| EFS | 210 |
+| GLOBALACCELERATOR | 185 |
 | IVS_LOW_LATENCY | 2 |
 | IVS_REALTIME | 254 |
 | KINESIS_VIDEO_STREAMS | 105 |
@@ -44,7 +44,7 @@ Last updated: 2026-12-23 16:56:30 UTC
 
 | Region | IP Ranges |
 |--------|----------:|
-| GLOBAL | 411 |
+| GLOBAL | 413 |
 | af-south-1 | 157 |
 | ap-east-1 | 167 |
 | ap-east-2 | 88 |
@@ -80,7 +80,7 @@ Last updated: 2026-12-23 16:56:30 UTC
 | mx-central-1 | 89 |
 | sa-east-1 | 313 |
 | sa-west-1 | 75 |
-| us-east-1 | 1,470 |
+| us-east-1 | 1,471 |
 | us-east-2 | 587 |
 | us-gov-east-1 | 127 |
 | us-gov-west-1 | 156 |
