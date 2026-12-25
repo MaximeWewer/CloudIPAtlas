@@ -1,6 +1,6 @@
 # Ahrefs IP Ranges
 
-Last updated: 2026-12-24 16:55:13 UTC
+Last updated: 2026-12-25 16:56:40 UTC
 
 ## Summary Statistics
 

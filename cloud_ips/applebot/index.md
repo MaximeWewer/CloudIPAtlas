@@ -1,6 +1,6 @@
 # Applebot IP Ranges
 
-Last updated: 2026-12-24 16:55:12 UTC
+Last updated: 2026-12-25 16:56:41 UTC
 
 ## Summary Statistics
 

@@ -1,18 +1,18 @@
 # AWS IP Ranges
 
-Last updated: 2026-12-24 16:55:07 UTC
+Last updated: 2026-12-25 16:56:33 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 11,627
-- **IPv4 ranges**: 8,076 (102,664,083 addresses)
+- **Total IPs/Ranges**: 11,628
+- **IPv4 ranges**: 8,077 (102,664,595 addresses)
 - **IPv6 ranges**: 3,551 (96,633,679,466 /64 subnets)
 
 ## Services (27)
 
 | Service | IP Ranges |
 |---------|----------:|
-| AMAZON | 9,495 |
+| AMAZON | 9,496 |
 | AMAZON_APPFLOW | 48 |
 | AMAZON_CONNECT | 36 |
 | API_GATEWAY | 216 |
@@ -79,7 +79,7 @@ Last updated: 2026-12-24 16:55:07 UTC
 | me-west-1 | 70 |
 | mx-central-1 | 89 |
 | sa-east-1 | 313 |
-| sa-west-1 | 75 |
+| sa-west-1 | 76 |
 | us-east-1 | 1,471 |
 | us-east-2 | 587 |
 | us-gov-east-1 | 127 |
