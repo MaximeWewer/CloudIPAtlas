@@ -1,6 +1,6 @@
 # Vultr IP Ranges
 
-Last updated: 2026-12-25 16:56:36 UTC
+Last updated: 2026-12-26 15:57:55 UTC
 
 ## Summary Statistics
 
