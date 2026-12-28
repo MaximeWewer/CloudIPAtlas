@@ -1,6 +1,6 @@
 # CCBot IP Ranges
 
-Last updated: 2026-12-26 15:57:59 UTC
+Last updated: 2026-12-28 20:27:41 UTC
 
 ## Summary Statistics
 
