@@ -1,6 +1,6 @@
 # Scaleway IP Ranges
 
-Last updated: 2026-12-28 20:27:33 UTC
+Last updated: 2026-12-29 17:37:39 UTC
 
 ## Summary Statistics
 

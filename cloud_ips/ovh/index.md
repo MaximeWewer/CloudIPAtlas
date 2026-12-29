@@ -1,6 +1,6 @@
 # OVH IP Ranges
 
-Last updated: 2026-12-28 20:27:35 UTC
+Last updated: 2026-12-29 17:37:39 UTC
 
 ## Summary Statistics
 
@@ -12,7 +12,6 @@ Last updated: 2026-12-28 20:27:35 UTC
 
 | Service | IP Ranges |
 |---------|----------:|
-| Cluster-024 | 26 |
 | Cluster-100 | 26 |
 | Cluster-102 | 24 |
 | Cluster-103 | 24 |
@@ -29,6 +28,7 @@ Last updated: 2026-12-28 20:27:35 UTC
 | Cluster-120 | 26 |
 | Cluster-121 | 25 |
 | Cluster-123 | 26 |
+| Cluster-124 | 26 |
 | Cluster-126 | 26 |
 | Cluster-127 | 26 |
 | Cluster-128 | 26 |
