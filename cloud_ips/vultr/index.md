@@ -1,11 +1,11 @@
 # Vultr IP Ranges
 
-Last updated: 2026-12-29 17:37:42 UTC
+Last updated: 2026-12-30 17:23:06 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 498
-- **IPv4 ranges**: 446 (1,058,816 addresses)
+- **Total IPs/Ranges**: 499
+- **IPv4 ranges**: 447 (1,060,864 addresses)
 - **IPv6 ranges**: 52 (3,355,574,272 /64 subnets)
 
 ## Regions (38)
@@ -40,7 +40,7 @@ Last updated: 2026-12-29 17:37:42 UTC
 | Port Melbourne, AU | 3 |
 | Rosh HaAyin, IL | 3 |
 | Santa Clara, US | 12 |
-| Santiago de Queretaro, MX | 3 |
+| Santiago de Queretaro, MX | 4 |
 | Santiago, CL | 3 |
 | Seoul, KR | 4 |
 | Shinagawa-ku, JP | 44 |
