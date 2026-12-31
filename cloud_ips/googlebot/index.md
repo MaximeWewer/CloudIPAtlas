@@ -1,6 +1,6 @@
 # Googlebot IP Ranges
 
-Last updated: 2026-12-30 17:23:09 UTC
+Last updated: 2026-12-31 17:37:09 UTC
 
 ## Summary Statistics
 

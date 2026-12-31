@@ -1,11 +1,11 @@
 # Vultr IP Ranges
 
-Last updated: 2026-12-30 17:23:06 UTC
+Last updated: 2026-12-31 17:37:07 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 499
-- **IPv4 ranges**: 447 (1,060,864 addresses)
+- **Total IPs/Ranges**: 500
+- **IPv4 ranges**: 448 (1,064,960 addresses)
 - **IPv6 ranges**: 52 (3,355,574,272 /64 subnets)
 
 ## Regions (38)
@@ -21,7 +21,7 @@ Last updated: 2026-12-30 17:23:06 UTC
 | Dallas, US | 29 |
 | Eagan, US | 2 |
 | Elk Grove Village, US | 38 |
-| Frankfurt, DE | 29 |
+| Frankfurt, DE | 30 |
 | Honolulu, US | 3 |
 | Isando Gauteng, ZA | 2 |
 | Kansas City, US | 2 |

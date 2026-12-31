@@ -1,10 +1,10 @@
 # Zscaler IP Ranges
 
-Last updated: 2026-12-30 17:23:06 UTC
+Last updated: 2026-12-31 17:37:06 UTC
 
 ## Summary Statistics
 
-- **Total IPs/Ranges**: 202
-- **IPv4 ranges**: 149 (814,337 addresses)
+- **Total IPs/Ranges**: 203
+- **IPv4 ranges**: 150 (815,361 addresses)
 - **IPv6 ranges**: 53 (3,473,408 /64 subnets)
 
