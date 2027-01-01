@@ -1,6 +1,6 @@
 # Bunny CDN IP Ranges
 
-Last updated: 2026-12-31 17:37:09 UTC
+Last updated: 2027-01-01 17:49:22 UTC
 
 ## Summary Statistics
 
