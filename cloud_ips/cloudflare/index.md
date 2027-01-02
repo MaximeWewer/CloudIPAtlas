@@ -1,6 +1,6 @@
 # Cloudflare IP Ranges
 
-Last updated: 2027-01-01 17:49:12 UTC
+Last updated: 2027-01-02 16:42:04 UTC
 
 ## Summary Statistics
 
